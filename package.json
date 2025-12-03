@@ -1,0 +1,27 @@
+{
+  "name": "project-visualizer",
+  "version": "1.0.0",
+  "description": "CLI tool to scan code projects and create interactive visual graph of structure",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node src/main.js demo-project"
+  },
+  "keywords": [
+    "cli",
+    "code",
+    "visualization",
+    "graph",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chokidar": "^3.5.3"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
