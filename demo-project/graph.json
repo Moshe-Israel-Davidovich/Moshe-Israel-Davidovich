@@ -1,0 +1,556 @@
+{
+  "nodes": [
+    {
+      "id": "file_0",
+      "label": "css/style.css",
+      "type": "file",
+      "file": "demo-project/css/style.css",
+      "relativePath": "css/style.css",
+      "extension": ".css",
+      "components": [
+        "css_mainTitle_1",
+        "css_contentArea_2",
+        "css_actionButton_3",
+        "css_messageArea_4",
+        "css_secondButton_5"
+      ]
+    },
+    {
+      "id": "css_mainTitle_1",
+      "label": "#mainTitle",
+      "type": "style",
+      "file": "demo-project/css/style.css",
+      "parentFile": "file_0",
+      "cssId": "mainTitle",
+      "description": "סגנון לכותרת הראשית"
+    },
+    {
+      "id": "css_contentArea_2",
+      "label": "#contentArea",
+      "type": "style",
+      "file": "demo-project/css/style.css",
+      "parentFile": "file_0",
+      "cssId": "contentArea",
+      "description": "סגנון לאזור התוכן"
+    },
+    {
+      "id": "css_actionButton_3",
+      "label": "#actionButton",
+      "type": "style",
+      "file": "demo-project/css/style.css",
+      "parentFile": "file_0",
+      "cssId": "actionButton",
+      "description": "סגנון לכפתור הפעולה"
+    },
+    {
+      "id": "css_messageArea_4",
+      "label": "#messageArea",
+      "type": "style",
+      "file": "demo-project/css/style.css",
+      "parentFile": "file_0",
+      "cssId": "messageArea",
+      "description": "סגנון לאזור ההודעות"
+    },
+    {
+      "id": "css_secondButton_5",
+      "label": "#secondButton",
+      "type": "style",
+      "file": "demo-project/css/style.css",
+      "parentFile": "file_0",
+      "cssId": "secondButton",
+      "description": "סגנון לכפתור השני"
+    },
+    {
+      "id": "file_6",
+      "label": "index.html",
+      "type": "file",
+      "file": "demo-project/index.html",
+      "relativePath": "index.html",
+      "extension": ".html",
+      "components": [
+        "html_mainTitle_7",
+        "html_contentArea_8",
+        "html_actionButton_9",
+        "html_messageArea_10",
+        "html_secondButton_11"
+      ]
+    },
+    {
+      "id": "html_mainTitle_7",
+      "label": "H1#mainTitle",
+      "type": "element",
+      "file": "demo-project/index.html",
+      "parentFile": "file_6",
+      "htmlId": "mainTitle",
+      "description": "כותרת ראשית של העמוד"
+    },
+    {
+      "id": "html_contentArea_8",
+      "label": "DIV#contentArea",
+      "type": "element",
+      "file": "demo-project/index.html",
+      "parentFile": "file_6",
+      "htmlId": "contentArea",
+      "description": "אזור תוכן ראשי"
+    },
+    {
+      "id": "html_actionButton_9",
+      "label": "BUTTON#actionButton",
+      "type": "element",
+      "file": "demo-project/index.html",
+      "parentFile": "file_6",
+      "htmlId": "actionButton",
+      "description": "כפתור אינטראקטיבי"
+    },
+    {
+      "id": "html_messageArea_10",
+      "label": "DIV#messageArea",
+      "type": "element",
+      "file": "demo-project/index.html",
+      "parentFile": "file_6",
+      "htmlId": "messageArea",
+      "description": "אזור הודעות"
+    },
+    {
+      "id": "html_secondButton_11",
+      "label": "BUTTON#secondButton",
+      "type": "element",
+      "file": "demo-project/index.html",
+      "parentFile": "file_6",
+      "htmlId": "secondButton",
+      "description": "כפתור שני"
+    },
+    {
+      "id": "file_12",
+      "label": "js/main.js",
+      "type": "file",
+      "file": "demo-project/js/main.js",
+      "relativePath": "js/main.js",
+      "extension": ".js",
+      "components": [
+        "js_func_13",
+        "js_func_14",
+        "js_func_15",
+        "js_func_16",
+        "js_func_17",
+        "js_func_18",
+        "js_func_19",
+        "js_func_20"
+      ]
+    },
+    {
+      "id": "js_func_13",
+      "label": "initApp",
+      "type": "function",
+      "file": "demo-project/js/main.js",
+      "parentFile": "file_12",
+      "description": "פונקציית אתחול ראשית",
+      "start": 31
+    },
+    {
+      "id": "js_func_14",
+      "label": "setupEventListeners",
+      "type": "function",
+      "file": "demo-project/js/main.js",
+      "parentFile": "file_12",
+      "description": "הגדרת מאזיני אירועים",
+      "start": 171
+    },
+    {
+      "id": "js_func_15",
+      "label": "handleButtonClick",
+      "type": "function",
+      "file": "demo-project/js/main.js",
+      "parentFile": "file_12",
+      "description": "פונקציה לטיפול בלחיצה על הכפתור הראשי",
+      "start": 569
+    },
+    {
+      "id": "js_func_16",
+      "label": "handleSecondButtonClick",
+      "type": "function",
+      "file": "demo-project/js/main.js",
+      "parentFile": "file_12",
+      "description": "פונקציה לטיפול בלחיצה על הכפתור השני",
+      "start": 742
+    },
+    {
+      "id": "js_func_17",
+      "label": "showMessage",
+      "type": "function",
+      "file": "demo-project/js/main.js",
+      "parentFile": "file_12",
+      "description": "הצגת הודעה באזור ההודעות",
+      "start": 867
+    },
+    {
+      "id": "js_func_18",
+      "label": "updateTitle",
+      "type": "function",
+      "file": "demo-project/js/main.js",
+      "parentFile": "file_12",
+      "description": "עדכון הכותרת הראשית",
+      "start": 1204
+    },
+    {
+      "id": "js_func_19",
+      "label": "resetTitle",
+      "type": "function",
+      "file": "demo-project/js/main.js",
+      "parentFile": "file_12",
+      "description": "איפוס הכותרת למצב המקורי",
+      "start": 1403
+    },
+    {
+      "id": "js_func_20",
+      "label": "showWelcomeMessage",
+      "type": "function",
+      "file": "demo-project/js/main.js",
+      "parentFile": "file_12",
+      "description": "הצגת הודעת ברכה",
+      "start": 1494
+    },
+    {
+      "id": "file_21",
+      "label": "js/utils.js",
+      "type": "file",
+      "file": "demo-project/js/utils.js",
+      "relativePath": "js/utils.js",
+      "extension": ".js",
+      "components": [
+        "js_func_22",
+        "js_func_23",
+        "js_func_24",
+        "js_func_25",
+        "js_func_26",
+        "js_func_27"
+      ]
+    },
+    {
+      "id": "js_func_22",
+      "label": "logAction",
+      "type": "function",
+      "file": "demo-project/js/utils.js",
+      "parentFile": "file_21",
+      "description": "פונקציה לרישום פעולות",
+      "start": 32
+    },
+    {
+      "id": "js_func_23",
+      "label": "checkBrowserSupport",
+      "type": "function",
+      "file": "demo-project/js/utils.js",
+      "parentFile": "file_21",
+      "description": "פונקציה לבדיקת תמיכה בדפדפן",
+      "start": 296
+    },
+    {
+      "id": "js_func_24",
+      "label": "formatDate",
+      "type": "function",
+      "file": "demo-project/js/utils.js",
+      "parentFile": "file_21",
+      "description": "פונקציה לעיצוב תאריכים",
+      "start": 589
+    },
+    {
+      "id": "js_func_25",
+      "label": "validateInput",
+      "type": "function",
+      "file": "demo-project/js/utils.js",
+      "parentFile": "file_21",
+      "description": "פונקציה לאימות קלט",
+      "start": 759
+    },
+    {
+      "id": "js_func_26",
+      "label": "generateId",
+      "type": "function",
+      "file": "demo-project/js/utils.js",
+      "parentFile": "file_21",
+      "description": "פונקציה ליצירת מזהה ייחודי",
+      "start": 1037
+    },
+    {
+      "id": "js_func_27",
+      "label": "getUrlParameters",
+      "type": "function",
+      "file": "demo-project/js/utils.js",
+      "parentFile": "file_21",
+      "description": "פונקציה לקבלת פרמטרים מה-URL",
+      "start": 1176
+    }
+  ],
+  "edges": [
+    {
+      "from": "file_0",
+      "to": "css_mainTitle_1",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_0",
+      "to": "css_contentArea_2",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_0",
+      "to": "css_actionButton_3",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_0",
+      "to": "css_messageArea_4",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_0",
+      "to": "css_secondButton_5",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_6",
+      "to": "html_mainTitle_7",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_6",
+      "to": "html_contentArea_8",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_6",
+      "to": "html_actionButton_9",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_6",
+      "to": "html_messageArea_10",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_6",
+      "to": "html_secondButton_11",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_12",
+      "to": "js_func_13",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_12",
+      "to": "js_func_14",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_12",
+      "to": "js_func_15",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_12",
+      "to": "js_func_16",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_12",
+      "to": "js_func_17",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_12",
+      "to": "js_func_18",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_12",
+      "to": "js_func_19",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_12",
+      "to": "js_func_20",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_21",
+      "to": "js_func_22",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_21",
+      "to": "js_func_23",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_21",
+      "to": "js_func_24",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_21",
+      "to": "js_func_25",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_21",
+      "to": "js_func_26",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "file_21",
+      "to": "js_func_27",
+      "label": "contains",
+      "type": "containment"
+    },
+    {
+      "from": "js_func_13",
+      "to": "js_func_14",
+      "label": "calls",
+      "type": "function-call"
+    },
+    {
+      "from": "js_func_13",
+      "to": "js_func_20",
+      "label": "calls",
+      "type": "function-call"
+    },
+    {
+      "from": "js_func_15",
+      "to": "js_func_17",
+      "label": "calls",
+      "type": "function-call"
+    },
+    {
+      "from": "js_func_15",
+      "to": "js_func_18",
+      "label": "calls",
+      "type": "function-call"
+    },
+    {
+      "from": "js_func_15",
+      "to": "js_func_22",
+      "label": "calls",
+      "type": "function-call"
+    },
+    {
+      "from": "js_func_16",
+      "to": "js_func_17",
+      "label": "calls",
+      "type": "function-call"
+    },
+    {
+      "from": "js_func_16",
+      "to": "js_func_19",
+      "label": "calls",
+      "type": "function-call"
+    },
+    {
+      "from": "js_func_19",
+      "to": "js_func_18",
+      "label": "calls",
+      "type": "function-call"
+    },
+    {
+      "from": "js_func_20",
+      "to": "js_func_17",
+      "label": "calls",
+      "type": "function-call"
+    },
+    {
+      "from": "js_func_14",
+      "to": "html_actionButton_9",
+      "label": "manipulates",
+      "type": "dom-manipulation"
+    },
+    {
+      "from": "js_func_14",
+      "to": "html_secondButton_11",
+      "label": "manipulates",
+      "type": "dom-manipulation"
+    },
+    {
+      "from": "js_func_17",
+      "to": "html_messageArea_10",
+      "label": "manipulates",
+      "type": "dom-manipulation"
+    },
+    {
+      "from": "js_func_18",
+      "to": "html_mainTitle_7",
+      "label": "manipulates",
+      "type": "dom-manipulation"
+    },
+    {
+      "from": "html_mainTitle_7",
+      "to": "css_mainTitle_1",
+      "label": "styled-by",
+      "type": "styling"
+    },
+    {
+      "from": "html_contentArea_8",
+      "to": "css_contentArea_2",
+      "label": "styled-by",
+      "type": "styling"
+    },
+    {
+      "from": "html_actionButton_9",
+      "to": "css_actionButton_3",
+      "label": "styled-by",
+      "type": "styling"
+    },
+    {
+      "from": "html_messageArea_10",
+      "to": "css_messageArea_4",
+      "label": "styled-by",
+      "type": "styling"
+    },
+    {
+      "from": "html_secondButton_11",
+      "to": "css_secondButton_5",
+      "label": "styled-by",
+      "type": "styling"
+    },
+    {
+      "from": "file_12",
+      "to": "file_21",
+      "label": "uses",
+      "type": "file-relationship"
+    },
+    {
+      "from": "file_12",
+      "to": "file_6",
+      "label": "uses",
+      "type": "file-relationship"
+    },
+    {
+      "from": "file_6",
+      "to": "file_0",
+      "label": "uses",
+      "type": "file-relationship"
+    }
+  ]
+}

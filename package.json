@@ -1,0 +1,31 @@
+{
+  "name": "project-visualizer",
+  "version": "1.0.0",
+  "description": "CLI tool to scan code projects and create interactive visual graph of structure",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/scanner.test.js && node src/main.js demo-project",
+    "test:unit": "node test/scanner.test.js"
+  },
+  "keywords": [
+    "cli",
+    "code",
+    "visualization",
+    "graph",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "acorn": "^8.10.0",
+    "acorn-walk": "^8.2.0",
+    "chokidar": "^3.5.3",
+    "node-html-parser": "^6.1.10"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
